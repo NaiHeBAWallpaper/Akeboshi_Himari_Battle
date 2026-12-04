@@ -1,3 +1,5 @@
+![Akeboshi Himari (Battle) wallpaper preview](assets/loading.jpg)
+
 # Akeboshi Himari (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
